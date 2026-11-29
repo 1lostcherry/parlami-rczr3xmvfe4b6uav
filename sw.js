@@ -1,6 +1,6 @@
 /* Parlami service worker – generated at build time. */
-const VERSION = 'parlami-b579a3a9bd';
-const FILES = ["./","./assets/index-C0w4eeJZ.js","./assets/index-CYpV4-gX.css","./assets/nunito-DQgvo7vh.woff","./assets/nunito-italic-C-lXH1aO.woff","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512-maskable.png","./icons/icon-512.png","./icons/icon.svg","./index.html","./manifest.webmanifest"];
+const VERSION = 'parlami-e2e5e52c0e';
+const FILES = ["./","./assets/index-CYpV4-gX.css","./assets/index-LtSzYK8c.js","./assets/nunito-DQgvo7vh.woff","./assets/nunito-italic-C-lXH1aO.woff","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512-maskable.png","./icons/icon-512.png","./icons/icon.svg","./index.html","./manifest.webmanifest"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
